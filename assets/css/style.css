@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.header {
+    background: #1e3a5f;
+    color: white;
+    padding: 22px 7%;
+}
+
+.header h1 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.navbar {
+    background: white;
+    padding: 15px 7%;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.navbar a {
+    color: #1e3a5f;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    padding: 12px 10px;
+    margin-right: 4px;
+}
+
+.container {
+    width: 86%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.page-title h2 {
+    color: #1e3a5f;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.article-card {
+    background: white;
+    padding: 23px;
+    margin-bottom: 18px;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.article-card h3 {
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.article-card p {
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.article-date {
+    color: #888;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.empty {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 9px;
+    color: #777;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: #555555;
+    font-size: 13px;
+}
+
+/* Pencarian artikel */
+.search-box {
+    margin: 20px 0;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Informasi artikel */
+#info-artikel {
+    margin: 15px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Navigasi pagination */
+#pagination {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+#pagination button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    background: #1e3a5f;
+    color: white;
+    cursor: pointer;
+}
+
+#pagination button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
